@@ -5,7 +5,7 @@
 * `/build_matches`
     * Copies over the schedule to the matches on the Google Sheet! This command only needs to be done once, after the schedule is generated.
 
-## Running the matching during the event
+## Running the matches during the event
 
 * `/summon_for_match [optional: match number]`
     * Sets up the voice channels for the next two matches and notifies the players involved via DM. Attempts to find the next unplayed match, or can be overridden with the optional parameter.
@@ -14,5 +14,7 @@
 
 ## Misc.
 
-* `/ping` --> For testing the bot's latency
-* `/reload <command>` --> For reloading a command during development
+* `/ping`
+    * For testing the bot's latency
+* `/reload <command>`
+    * For reloading a command during development
