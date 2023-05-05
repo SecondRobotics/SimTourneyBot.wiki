@@ -1,6 +1,6 @@
 ## Setting up the schedule at the beginning of the event
 
-* `/generate_schedule <participant role> <number of rounds>
+* `/generate_schedule <participant role> <number of rounds>`
     * Generates the match schedule on the Google Sheet! Takes in a discord role that should be assigned to everyone that is on the event roster. The number of rounds is the number of matches each player will play. Warning: surrogate matches are untested. Warning: the number of matches should exceed the number of players. This command only needs to be done once, but can be done again to regenerate the schedule.
 * `/build_matches`
     * Copies over the schedule to the matches on the Google Sheet! This command only needs to be done once, after the schedule is generated.
