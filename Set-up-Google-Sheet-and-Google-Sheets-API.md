@@ -1,3 +1,11 @@
+## Creating your GCP service worker
+
+1. Create a Google Sheet that you have edit access to for storing/sharing tournament data.
+2. Create a Google Cloud Platform project and enable both the Google Drive API and Google Sheets API.
+3. Click on credentials and create a "Service account". Name the service account whatever you want. Take note of the service account's email address: share your original Google Sheet with this email address and provide edit access. Skip over step two "Grant this service account access to project" by just pressing continue. On step three, click "Create Key" and download a JSON key to your computer.
+
+## Telling the bot about your GCP service worker
+
 After creating a Google Cloud Platform (GCP) service account and downloading a private key as a JSON file, you will want to look for two specific strings within the file. You are looking for the private key and the client email.
 
 * Make sure the proper private key and client email are saved in your `.env` file.
